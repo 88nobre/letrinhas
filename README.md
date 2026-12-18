@@ -100,7 +100,7 @@ O **Letrinhas** transforma a prática de leitura, consciência silábica e escri
 
 ```bash
 # Clonar o repositório
-git clone git@github.com:xDelorean/letrinhas.git
+git clone https://github.com/88nobre/letrinhas.git
 cd letrinhas
 
 # Fazer o build da imagem e iniciar em segundo plano
